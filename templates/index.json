@@ -15,7 +15,7 @@
         "caption_YKRgxn": {
           "type": "caption",
           "settings": {
-            "caption": "Psssstt... Ab 1. Oktober starten unsere Cosy Living Weeks!",
+            "caption": "Weihnachtsversand: Bestellungen bis einschließlich 13.12. kommen sicher noch vor Weihnachten bei euch an. Vom 24.12. bis 01.01. sind wir im Urlaub.",
             "text_style": "caption-with-letter-spacing",
             "text_size": "large"
           }
@@ -24,7 +24,6 @@
       "block_order": [
         "caption_YKRgxn"
       ],
-      "disabled": true,
       "name": "t:sections.rich-text.presets.name",
       "settings": {
         "desktop_content_position": "center",
